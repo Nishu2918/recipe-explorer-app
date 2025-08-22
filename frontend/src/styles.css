@@ -1,0 +1,32 @@
+:root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+body { margin: 0; background: #0b0c10; color: #e5e7eb; }
+.container { max-width: 1200px; margin: 24px auto; padding: 0 16px; }
+.header { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom: 12px; }
+.table { width: 100%; border-collapse: collapse; background: #111827; border-radius: 12px; overflow: hidden; }
+.table th, .table td { padding: 12px 10px; border-bottom: 1px solid #1f2937; text-align: left; vertical-align: top; }
+.table th { position: sticky; top: 0; background: #101418; z-index:2; font-weight:600; }
+.truncate { max-width: 380px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.input { background:#0f172a; color:#e5e7eb; border:1px solid #1f2937; border-radius:8px; padding:8px 10px; width:100%; }
+.select { background:#0f172a; color:#e5e7eb; border:1px solid #1f2937; border-radius:8px; padding:8px 10px; }
+.toolbar { display:grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 12px 0; }
+.badge { background:#1f2937; padding:2px 6px; border-radius:4px; font-size:12px; cursor: pointer;}
+.pagination { display:flex; align-items:center; gap:8px; margin-top: 12px; }
+.button { background:#2563eb; color:white; border:none; padding:8px 12px; border-radius:8px; cursor:pointer; }
+.button:disabled { background:#374151; cursor:not-allowed; }
+.row { cursor: pointer; }
+.drawer-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display:none; z-index: 999; }
+.drawer { position: fixed; top: 0; right: -480px; width: 480px; max-width: 95vw; height: 100vh; background: #0f172a; color: #e5e7eb; box-shadow: -8px 0 24px rgba(0,0,0,0.4); transition: right 0.25s ease; z-index: 1000; display: flex; flex-direction: column; }
+.drawer.open { right: 0; }
+.drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+.drawer-header { display:flex; align-items:center; gap:12px; justify-content:space-between; padding:16px; border-bottom:1px solid #1f2937; flex-shrink: 0; }
+.drawer-section { padding: 16px; border-bottom:1px solid #1f2937; }
+.drawer-content {flex: 1; overflow-y: auto; padding-bottom: 16px;}
+.kv { display:grid; grid-template-columns: 130px 1fr; gap: 8px; }
+.kv div:first-child { color:#9ca3af; }
+.nutrition { width: 100%; border-collapse: collapse; }
+.nutrition th, .nutrition td { border: 1px solid #1f2937; padding: 6px 8px; text-align:left; }
+.rating { display: inline-block; position: relative; font-size: 16px; line-height: 1; }
+.stars { letter-spacing: 2px; }
+.stars.bg { color: #374151; }
+.stars.fg { position: absolute; left: 0; top: 0; white-space: nowrap; overflow: hidden; color: #fbbf24; }
+.fallback { padding: 28px; text-align: center; background: #0f172a; border: 1px dashed #374151; border-radius: 12px; }
